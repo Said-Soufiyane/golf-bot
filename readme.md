@@ -1,138 +1,59 @@
-Overview
+# In the Rough — Autonomous Golf Ball Sorting Robot
 
-This repository contains the design files, test code, and documentation for In the Rough, an autonomous golf ball sorting robot developed for the 2026 ASEE Two-Year College Division (TYCD) Model Design Competition – Robot Range Picker.
+<p align="center">
+  <img src="media/images/golf_bot_cover.jpg" alt="Golf Bot cover" width="520">
+  <br/>
+  <em>In the Rough — golf ball sorting robot prototype</em>
+</p>
 
-The robot is designed to autonomously collect, sort, and deposit foam golf balls of three different colors (red, white, and blue) into their corresponding bins on a turf-covered field while operating under strict size, cost, and time constraints.
+## Overview
 
-This project was completed as part of ENGR-190 and represents an in-progress engineering prototype with validated subsystems and ongoing integration.
+This repository contains the design files, subsystem test code, and documentation for **In the Rough**, an autonomous golf ball sorting robot developed for the **2026 ASEE Two-Year College Division (TYCD) Model Design Competition – Robot Range Picker**.
 
-Repository Structure
-Golf_Bot/
-│
-├── Code/
-│   ├── BreakBeamtest.ino/
-│   ├── ColorSensortest.ino/
-│   ├── MotorTest.ino/
-│
-├── Docs/
-│   ├── Final_Report.pdf
-│
-├── Fusion_Final_Design/
-│   ├── Full_Assembly.step
-│
-├── IMAGES/
-│   ├── CAD renders
-│   ├── Prototype photos
-│   ├── Test setup images
-│
-└── README.md
+The robot is designed to autonomously collect, sort, and deposit foam golf balls of three different colors (**red, white, and blue**) into their corresponding bins on a turf-covered field while operating under strict size, cost, and time constraints.
 
-CAD Design (Fusion_Final_Design)
+This project was completed as part of **ENGR-190** and represents an **in-progress engineering prototype** with validated subsystems and ongoing system integration.
 
-The Fusion_Final_Design folder contains a fully assembled STEP file of the final robot design.
-This file represents the complete mechanical system, including intake, ramp, dispensing mechanism, and structural components.
+---
 
-Individual part files were consolidated into a single assembly file to simplify sharing, review, and version control.
+## Features
 
-Images of the CAD model and prototype are provided in the IMAGES folder for quick reference.
+- Autonomous golf ball collection and sorting concept
+- Break-beam sensing for ball detection
+- Color sensing for ball classification
+- Motor and encoder testing for controlled movement
+- Servo-based gating and dispensing
+- Full mechanical CAD assembly
+- Final report and project planning documents included
 
-Code Description
-BreakBeamtest.ino
+---
 
-Validates IR break-beam sensor functionality
+## Repository Layout
 
-Detects ball entry events
-
-Triggers servo actuation and visual indicators
-
-ColorSensortest.ino
-
-Reads RGB values from the color sensor
-
-Used to classify foam golf balls as red, white, or blue
-
-Designed for use with a stationary ball at the dispense location
-
-MotorTest.ino
-
-Tests DC motors and rotary encoders
-
-Verifies forward/reverse motion and encoder counts
-
-Used to validate navigation and positioning logic
-
-System Overview
-Mechanical
-
-Spinning intake discs for ball collection
-
-Cleated ramp/conveyor for ball elevation
-
-Gravity-fed dispense ramp
-
-Servo-controlled gates for single-ball release
-
-Majority of components were 3D printed for rapid iteration
-
-Electrical
-
-Microcontroller-based control system
-
-DC motors with rotary encoders
-
-Servo motors for ball control
-
-IR break-beam sensors
-
-Color sensor for sorting
-
-Buck converter providing stable 3–5V logic power
-
-Current Status
-
-✔ Intake mechanism tested
-✔ Break-beam sensor tested
-✔ Servo gating tested
-✔ Encoder-based navigation tested
-✔ Color sensor tested on controlled background
-
-⏳ Full system integration pending remaining parts
-⏳ Full-field autonomous testing in progress
-
-Lessons Learned
-
-Mechanical flow is critical to prevent ball jams
-
-Servo timing is essential for controlled dispensing
-
-Encoder feedback significantly improves navigation accuracy
-
-Mechanical solutions reduce software complexity
-
-Future Improvements
-
-Move the color sensor earlier in the ramp to enable pre-scanning
-
-Optimize gear ratios to reduce motor load
-
-Reduce overall robot footprint
-
-Improve center of gravity for stability
-
-Perform full competition-style trials
-
-Team
-
-Andrew
-
-Logan
-
-Zack
-
-Said
-
-Jorge
-
-License
-
-This repository is shared for educational and portfolio purposes.
+```text
+.
+├── README.md
+├── firmware/
+│   ├── breakbeam_servo_test/
+│   │   └── breakbeam_servo_test.ino
+│   ├── color_sensor_test/
+│   │   └── color_sensor_test.ino
+│   └── motor_test/
+│       └── motor_test.ino
+├── docs/
+│   ├── final_report.pdf
+│   └── gantt_bom.xlsx
+├── cad/
+│   └── full_assembly.step
+├── media/
+│   └── images/
+│       ├── golf_bot_cover.jpg
+│       ├── img_1224.jpeg
+│       ├── img_1227.jpeg
+│       ├── img_1232.jpeg
+│       ├── img_1241.jpeg
+│       ├── cad_screenshot_1.png
+│       └── cad_screenshot_2.png
+└── tools/
+    └── repo_maintenance/
+        └── golf_bot_repo_audit.py
