@@ -1,7 +1,7 @@
 # In the Rough — Autonomous Golf Ball Sorting Robot
 
 <p align="center">
-  <img src="media/images/golf_bot_cover.jpg" alt="Golf Bot cover" width="520">
+  <img src="IMAGES/1766090202.5666142.jpg" alt="Golf Bot cover" width="520">
   <br/>
   <em>In the Rough — golf ball sorting robot prototype</em>
 </p>
